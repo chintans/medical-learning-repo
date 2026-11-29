@@ -42,3 +42,8 @@
 - Offered: lighter cadence (2x/week, 3 MCQs) or pausing the scheduled task. Didn't change the task myself — needs his decision.
 - Avoided example answer letters in the message (S4 key is B B A / C A B A B; no letters given).
 - Next run: if answers arrive (chat or GitHub file), grade all, decide 0.2 from S4. If still silent, a one-line check-in only.
+
+## 2026-11-29: skipped run (third check-in)
+- S1–S5 still unanswered (7 runs, no reply). No new session, key, glossary change or mixed-test draw.
+- Sent a short check-in: S4 is the one that matters; reply in chat or type answers into the GitHub file; or say "pause".
+- Next run: if still silent, check-in only again. Keep it short; don't escalate frequency or add material.
