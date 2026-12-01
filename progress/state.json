@@ -16,7 +16,7 @@
   ],
   "diagnostic_done": false,
   "diagnostic_delivered": "2026-11-16",
-  "notes": "2026-11-29: S1-S5 still all pending (7th run with no reply). Third check-in only, no new session. Next run: if still silent, check-in only; suggest pausing the scheduled task. Do not add material.",
+  "notes": "2026-12-01: S1-S5 still all pending (8th run with no reply). Fourth check-in only, no new session. Next run: same (short check-in only, no new material) unless answers arrive; pausing the scheduled task needs his decision.",
   "mixed_test_check": {
     "session": 5,
     "rule": "p = min(1, sessions_since_last_test/8); eligible from session 5; never two in a row",
@@ -26,16 +26,18 @@
     "result": "draw < p (hit) but DEFERRED: 4 sessions pending, protocol requires a lighter review-heavy session, and a mixed test can't be weighted to weak areas with no data. Make a fresh draw next eligible run.",
     "note_2026-11-25": "No session written, so no draw made this run. Fresh draw at the next run that writes a session.",
     "note_2026-11-27": "No session written, so no draw made this run.",
-    "note_2026-11-29": "No session written, so no draw made this run."
+    "note_2026-11-29": "No session written, so no draw made this run.",
+    "note_2026-12-01": "No session written, so no draw made this run."
   },
   "journal_drill_check": {
     "session": 5,
     "result": "not eligible (journal drills start in Phase 1)"
   },
-  "last_run_date": "2026-11-29",
+  "last_run_date": "2026-12-01",
   "skipped_runs": [
     "2026-11-25",
     "2026-11-27",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-01"
   ]
 }
