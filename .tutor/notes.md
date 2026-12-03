@@ -52,3 +52,8 @@
 - S1–S5 still unanswered (8 runs, no reply in chat or on GitHub). No new session, key, glossary change or mixed-test draw.
 - Sent one short check-in: S4 is the gate (8 MCQs, ~10 min); reply in chat, type into the GitHub file, or say "pause". No example answer letters.
 - Next run: if still silent, same short check-in only. Don't pause or change the scheduled task without his say-so.
+
+## 2026-12-03: skipped run (fifth check-in)
+- S1–S5 still unanswered (9 runs, no reply in chat or on GitHub). No new session, key, glossary change or mixed-test draw.
+- Sent one short check-in (S4 is the gate; reply in chat, type into the GitHub file, or say "pause"). No example answer letters.
+- Next run: same short check-in only unless answers arrive. Don't pause or change the scheduled task without his say-so.

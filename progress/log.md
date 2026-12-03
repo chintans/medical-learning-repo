@@ -11,3 +11,4 @@
 | – | 2026-11-27 | Skipped: second check-in; offered lighter cadence or pause (S1–S5 pending) | Check-in | – | – |
 | – | 2026-11-29 | Skipped: third check-in (S1–S5 pending) | Check-in | – | – |
 | – | 2026-12-01 | Skipped: fourth check-in (S1–S5 pending) | Check-in | – | – |
+| – | 2026-12-03 | Skipped: fifth check-in (S1–S5 pending) | Check-in | – | – |
