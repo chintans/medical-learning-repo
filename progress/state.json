@@ -16,7 +16,7 @@
   ],
   "diagnostic_done": false,
   "diagnostic_delivered": "2026-11-16",
-  "notes": "2026-12-05: S1-S5 still all pending (10th run with no reply). Sixth check-in only, no new session. Next run: same (short check-in only) unless answers arrive; pausing the scheduled task needs his decision.",
+  "notes": "2026-12-07: S1-S5 still all pending (11th run with no reply). Seventh check-in only, no new session. Next run: same (short check-in only) unless answers arrive; pausing the scheduled task needs his decision.",
   "mixed_test_check": {
     "session": 5,
     "rule": "p = min(1, sessions_since_last_test/8); eligible from session 5; never two in a row",
@@ -29,19 +29,21 @@
     "note_2026-11-29": "No session written, so no draw made this run.",
     "note_2026-12-01": "No session written, so no draw made this run.",
     "note_2026-12-03": "No session written, so no draw made this run.",
-    "note_2026-12-05": "No session written, so no draw made this run."
+    "note_2026-12-05": "No session written, so no draw made this run.",
+    "note_2026-12-07": "No session written, so no draw made this run."
   },
   "journal_drill_check": {
     "session": 5,
     "result": "not eligible (journal drills start in Phase 1)"
   },
-  "last_run_date": "2026-12-05",
+  "last_run_date": "2026-12-07",
   "skipped_runs": [
     "2026-11-25",
     "2026-11-27",
     "2026-11-29",
     "2026-12-01",
     "2026-12-03",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
   ]
 }
