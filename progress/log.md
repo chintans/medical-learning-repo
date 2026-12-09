@@ -14,3 +14,4 @@
 | – | 2026-12-03 | Skipped: fifth check-in (S1–S5 pending) | Check-in | – | – |
 | – | 2026-12-05 | Skipped: sixth check-in (S1–S5 pending) | Check-in | – | – |
 | – | 2026-12-07 | Skipped: seventh check-in (S1–S5 pending) | Check-in | – | – |
+| – | 2026-12-09 | Skipped: eighth check-in (S1–S5 pending) | Check-in | – | – |
